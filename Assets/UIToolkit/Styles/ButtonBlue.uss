@@ -1,0 +1,27 @@
+:root {
+}
+
+.button-blue {
+    -unity-font-definition: url("project://database/Assets/UIToolkit/Fonts/SpoqaHanSansNeo-Bold.ttf?fileID=12800000&guid=bdf8390f8f1d348c180127e261e19c08&type=3#SpoqaHanSansNeo-Bold");
+    color: rgb(255, 255, 255);
+    border-top-left-radius: 20px;
+    border-top-right-radius: 20px;
+    border-bottom-left-radius: 20px;
+    border-bottom-right-radius: 20px;
+    margin-left: 20px;
+    margin-right: 20px;
+    background-color: rgb(65, 119, 233);
+    transition-duration: 0.5s;
+    transition-timing-function: ease-out-elastic;
+}
+
+.button-blue:hover {
+    background-color: rgb(79, 186, 236);
+    transition-duration: 0.5s;
+    transition-timing-function: ease-out-elastic;
+    scale: 1.1 1;
+}
+
+.button-blue:active {
+    background-color: rgb(236, 111, 79);
+}
