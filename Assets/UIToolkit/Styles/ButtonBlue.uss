@@ -81,3 +81,46 @@
 .scrim--fadein {
     opacity: 1;
 }
+
+.image--boy {
+    flex-grow: 1;
+    background-image: url("project://database/Assets/UIToolkit/Images/Boy.png?fileID=2800000&guid=5984534f3fb3a46dd8567c6467e75cd1&type=3#Boy");
+    width: 40%;
+    height: 70%;
+    aspect-ratio: auto;
+    -unity-background-scale-mode: scale-to-fit;
+    background-size: contain;
+    max-width: 40%;
+    flex-direction: column;
+    bottom: auto;
+    justify-content: flex-start;
+    background-position-x: center;
+    background-position-y: top 5px;
+    transition-timing-function: ease-out-cubic;
+    transition-duration: 2s;
+}
+
+.image--boy--inair {
+    translate: -234px -66%;
+}
+
+.image--girl {
+    flex-grow: 1;
+    background-image: url("project://database/Assets/UIToolkit/Images/tv.png?fileID=2800000&guid=b2988bb3dba1c43d1a2eb3a50930a563&type=3#tv");
+    -unity-background-scale-mode: scale-to-fit;
+    width: auto;
+    -unity-text-align: upper-left;
+    align-self: center;
+    aspect-ratio: 1;
+    background-size: 150% 150%;
+    max-width: 301px;
+    background-color: rgba(0, 0, 0, 0);
+    transition-duration: 1s;
+    translate: 0 10%;
+}
+
+.image--girl--up {
+    translate: 0 -5%;
+    -unity-font-definition: initial;
+    transition-duration: 1s;
+}
