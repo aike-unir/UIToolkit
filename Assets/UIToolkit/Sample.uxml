@@ -7,12 +7,21 @@
         </ui:VisualElement>
         <ui:VisualElement name="VisualElement" style="flex-grow: 1; background-color: rgb(255, 255, 255); width: 100%; height: 50%; background-position-y: center; flex-direction: column; aspect-ratio: auto; -unity-font-style: bold-and-italic; -unity-font-definition: url(&quot;project://database/Assets/UIToolkit/Fonts/SpoqaHanSansNeo-Medium.ttf?fileID=12800000&amp;guid=1757c6137f10a4d56a2da7a1449415f9&amp;type=3#SpoqaHanSansNeo-Medium&quot;);">
             <ui:VisualElement style="flex-grow: 1; justify-content: flex-start;">
-                <ui:Label text="Prueba" style="font-size: 35px; -unity-text-align: upper-center; margin-bottom: 4px; -unity-font-definition: url(&quot;project://database/Assets/UIToolkit/Fonts/SpoqaHanSansNeo-Bold.ttf?fileID=12800000&amp;guid=bdf8390f8f1d348c180127e261e19c08&amp;type=3#SpoqaHanSansNeo-Bold&quot;); -unity-font-style: bold; margin-top: 20px;"/>
-                <ui:Label text="Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum." style="height: 150px; -unity-text-align: middle-left; white-space: normal; font-size: 14px; word-spacing: 0; margin-left: 12px; margin-right: 12px; margin-top: 0; margin-bottom: 12px; -unity-font-style: normal;"/>
+                <ui:Label text="Prueba" class="text--title"/>
+                <ui:Label text="Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum." class="text--paragraph"/>
+            </ui:VisualElement>
+            <ui:VisualElement style="flex-grow: 1; height: 15%; background-color: rgb(255, 255, 255); justify-content: center;">
+                <ui:Button text="Button" name="Button_Open" class="button-blue" style="-unity-font-style: bold;"/>
             </ui:VisualElement>
         </ui:VisualElement>
-        <ui:VisualElement style="flex-grow: 1; height: 15%; background-color: rgb(255, 255, 255); justify-content: center;">
-            <ui:Button text="Button" class="button-blue"/>
+        <ui:VisualElement name="Container-Bottom" style="flex-grow: 1; position: absolute; background-color: rgba(45, 83, 243, 0); height: 100%; width: 100%; opacity: 1; display: flex;">
+            <ui:VisualElement name="Scrim" class="scrim"/>
+            <ui:VisualElement name="BottomSheet" class="bottomsheet">
+                <ui:Label text="Omnes" class="text--title"/>
+                <ui:VisualElement name="Image_Girl" style="flex-grow: 1; background-image: url(&quot;project://database/Assets/UIToolkit/Images/tv.png?fileID=2800000&amp;guid=b2988bb3dba1c43d1a2eb3a50930a563&amp;type=3#tv&quot;); -unity-background-scale-mode: scale-to-fit; width: auto; -unity-text-align: upper-left; align-self: center; aspect-ratio: 1; background-size: 150% 150%; max-width: 301px; background-color: rgba(0, 0, 0, 0);"/>
+                <ui:Label text="Sed in rebus apertissimis nimium longi sumus" class="text--paragraph" style="-unity-font-definition: url(&quot;project://database/Assets/UIToolkit/Fonts/SpoqaHanSansNeo-Medium.ttf?fileID=12800000&amp;guid=1757c6137f10a4d56a2da7a1449415f9&amp;type=3#SpoqaHanSansNeo-Medium&quot;); -unity-text-align: middle-center; height: 85px;"/>
+                <ui:Button text="Button" name="Button_Close" style="position: absolute; top: 19px; right: 14px; aspect-ratio: 1; -unity-font-definition: initial; color: rgba(14, 8, 8, 0); background-color: rgba(188, 188, 188, 0); background-image: url(&quot;project://database/Assets/UI/UnityThemes/UnityDefaultRuntimeTheme.tss?fileID=5866165431930342980&amp;guid=01349e21294ac47fab21518379dd1b8e&amp;type=3#Remove@2x&quot;); -unity-background-scale-mode: scale-to-fit; border-top-width: 1px; border-left-color: rgba(149, 149, 149, 0); border-right-color: rgba(149, 149, 149, 0); border-top-color: rgba(149, 149, 149, 0); border-bottom-color: rgba(149, 149, 149, 0); -unity-background-image-tint-color: rgb(0, 0, 0);"/>
+            </ui:VisualElement>
         </ui:VisualElement>
     </ui:VisualElement>
 </ui:UXML>

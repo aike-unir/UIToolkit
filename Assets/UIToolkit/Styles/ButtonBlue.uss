@@ -19,9 +19,65 @@
     background-color: rgb(79, 186, 236);
     transition-duration: 0.5s;
     transition-timing-function: ease-out-elastic;
-    scale: 1.1 1;
+    scale: 1.1 1.1;
 }
 
 .button-blue:active {
     background-color: rgb(236, 111, 79);
+}
+
+.text--title {
+    font-size: 35px;
+    -unity-text-align: upper-center;
+    margin-bottom: 4px;
+    -unity-font-definition: url("project://database/Assets/UIToolkit/Fonts/SpoqaHanSansNeo-Bold.ttf?fileID=12800000&guid=bdf8390f8f1d348c180127e261e19c08&type=3#SpoqaHanSansNeo-Bold");
+    -unity-font-style: bold;
+    margin-top: 20px;
+}
+
+.text--paragraph {
+    height: 150px;
+    -unity-text-align: middle-left;
+    white-space: normal;
+    font-size: 14px;
+    word-spacing: 0;
+    margin-left: 12px;
+    margin-right: 12px;
+    margin-top: 0;
+    margin-bottom: 12px;
+    -unity-font-style: normal;
+}
+
+.bottomsheet {
+    flex-grow: 1;
+    position: absolute;
+    height: 55%;
+    width: 100%;
+    bottom: 0;
+    border-top-left-radius: 20px;
+    border-top-right-radius: 20px;
+    background-color: rgb(255, 255, 255);
+    transform-origin: center 134%;
+    translate: 0 100%;
+    transition-duration: 1s;
+    transition-timing-function: ease-out-bounce;
+}
+
+.bottomsheet--up {
+    -unity-font-definition: initial;
+    transition-timing-function: ease-out-bounce;
+    transition-duration: 1s;
+    translate: 0 0%;
+}
+
+.scrim {
+    flex-grow: 1;
+    background-color: rgba(0, 0, 0, 0.62);
+    opacity: 0;
+    transition-duration: 1s;
+    -unity-font-definition: initial;
+}
+
+.scrim--fadein {
+    opacity: 1;
 }
