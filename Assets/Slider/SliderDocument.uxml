@@ -1,0 +1,4 @@
+<ui:UXML xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:ui="UnityEngine.UIElements" xmlns:uie="UnityEditor.UIElements" noNamespaceSchemaLocation="../../UIElementsSchema/UIElements.xsd" editor-extension-mode="False">
+    <Style src="project://database/Assets/Slider/Styles/CustomControls.uss?fileID=7433441132597879392&amp;guid=a7f11bc620488474c85be43ef31555c9&amp;type=3#CustomControls"/>
+    <ui:Slider label="Slider" value="50" high-value="100" name="MySlider" style="width: 100%; height: 80px; background-image: url(&quot;project://database/Assets/Slider/slider_black.png?fileID=21300000&amp;guid=690706a8463fb4ee4b2889c11819e0f5&amp;type=3#slider_black&quot;); -unity-background-scale-mode: stretch-to-fill; background-repeat: no-repeat no-repeat; background-size: 100% 100%; margin-left: 0; margin-right: 0;"/>
+</ui:UXML>
